@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nextmind -AI Agency & Technology</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="shortcut icon" href="Images/Screenshot_15-1-2026_112958.png" type="image/x-icon">
+      <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+      <link rel="stylesheet" href="bootstrap-5.3.3-dist/css/bootstrap.min.css">
+      <link rel="stylesheet" href="bootstrap-5.3.3-dist/css/">
+    <style>
+      .navbar-nav :hover{
+        color: rgb(219, 76, 88);
+
+      }
+      .my-btn{
+        background-color: rgb(219, 76, 88); 
+        color: white;
+        font-weight: 650;
+      font-size: 20px;
+      border: none; 
+      font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+      }
+      .my-btn:hover{
+        background-color: white;
+        color: black;
+      }
+
+      .my-btn-b{ 
+        background-color: white; 
+        color: black; 
+        font-weight: bolder; 
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+        border: none;
+      }
+
+      .my-btn-b:hover{
+        background-color: rgb(219, 76, 88);
+        color: white;
+      }
+
+      .preloader{
+        position: fixed;
+        width: 100%;
+        height: 100%;
+        top: 0;
+        left: 0;
+        z-index: 9999;
+        justify-content: center;
+        align-items: center;
+        display: flex;
+        background: white;
+        animation: preloaderFade 0.5s 2s forwards;
+      }
+      @keyframes preloaderFade{
+        to {
+          opacity: 0;
+          visibility: hidden;
+          
+        }
+      }
+    </style>
+
+
+</head>
+<body>
+<div class="hero" style="min-height: 100vh; width: 100%; background-image: url(Images/Bg-Img.jpeg); background-size: cover; background-position: center; background-repeat: no-repeat;">
+  <nav class="navbar" data-aos="fade-up">
+    <div class="container-fluid px-0 col-12">
+      <img class="d-none d-lg-block" src="https://demo.awaikenthemes.com/landing/wp-content/uploads/2025/05/nextmind-logo.svg" alt="">
+      <ul class="navlinks d-flex px-2 d-none d-lg-block" style="gap: 20px; list-style: none; font-size: 20px; font-weight: 600;">
+        <div class="d-flex px-2" style="gap: 20px; align-items: center;">
+        <li><a href="" style="text-decoration: none; color: white; font-family: 'Trebuchet MS', Arial, sans-serif;">Demos</a></li>
+        <li><a href="" style="text-decoration: none; color: white; font-family: 'Trebuchet MS', Arial, sans-serif;">Feature</a></li>
+        <li><a href="" style="text-decoration: none; color: white; font-family: 'Trebuchet MS', Arial, sans-serif;">Documentation</a></li>
+        <li><a href="" style="text-decoration: none; color: white; font-family: 'Trebuchet MS', Arial, sans-serif;">Support</a></li>
+        
+        </div>
+      </ul>
+      <button class="my-btn d-none d-lg-block px-2 py-2 rounded" style="background-color: rgb(219, 76, 88);  color:white; font-weight: 650; font-size: 20px; border: none; font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+      ">Purchase Now</button>
+    </div>
+  </nav>
+
+  <div class="d-sm-block d-md-none">
+<nav class="navbar bg-body-tertiary fixed-top">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#"><img src="https://demo.awaikenthemes.com/landing/wp-content/uploads/2025/05/nextmind-logo.svg" alt=""></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
+      <div class="offcanvas-header">
+        <h5 class="offcanvas-title" id="offcanvasNavbarLabel"><img src="https://demo.awaikenthemes.com/landing/wp-content/uploads/2025/05/nextmind-logo.svg" alt=""></h5>
+        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+      </div>
+      <div class="offcanvas-body">
+        <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="demo.html">Demos</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="features.html">Features</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="documentation.html">Documentation</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="support.html">Support</a>
+          </li>
+        </ul>
+        <div class="container mt-5">
+          <button class="px-2 py-2 rounded" style="border: none; background-color: rgb(219, 76, 88);  color:white; font-weight: 650; font-size: 20px; font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif; align-items: start;">Purchase</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</nav>
+</div>
+
+  <div class="preloader">
+    <img src="Images/icons8-audio-wave.gif" alt="" class="logo">
+  </div>
+
+
+  <div class="container-fluid">
+    <div class="row">
+      <div class="col-12 col-lg-5 col-md-6" data-aos="fade-up" style="margin-top: 130px;">
+        <p class="text1">
+          <span class="intext1 d-flex" style="color: white; border: none; color: white; border-radius: 13px; background-color: rgba(128, 128, 128, 0.6); justify-content: center; width: 320px;">Clean & Flexible Responsive Design</span>
+        </p>
+
+        <h1 class="text2" style="color: white;">AI Agency & <br> Technology <br> HTML Template</h1>
+
+        <p class="intext2" style="color: white;">
+          Built and beautifully suited for AI agencies, tech startups, AI Image generator and AI Chatbot agency.
+        </p>
+        <div class="d-flex gap-3 mt-4">
+          <img src="https://demo.awaikenthemes.com/landing/wp-content/uploads/2025/05/html.svg" alt="">
+          <img src="https://demo.awaikenthemes.com/landing/wp-content/uploads/2025/05/css.svg" alt="">
+          <img src="https://demo.awaikenthemes.com/landing/wp-content/uploads/2025/05/w3c.svg" alt="">
+          <img src="https://demo.awaikenthemes.com/landing/wp-content/uploads/2025/05/bootstrap.svg" alt="">
+          <img src="https://demo.awaikenthemes.com/landing/wp-content/uploads/2025/05/Exclusive-feature-5.svg" alt="">
+        </div>
+        <div class="d-flex gap-3 my-4">
+          <button class="my-btn" style="border-radius: 12px; width: 200px; height: 50px; font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif; font-size: 18px;" >Explorer Demos <i class="bi bi-arrow-right mr-5"></i></button>
+          <button class="my-btn-b" style="border-radius: 12px; width: 200px; height: 50px; font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif; font-size: 18px;">Buy Template <i class="bi bi-arrow-right mr-5"></i></button>
+        </div> 
+      </div>
+
+   </div> 
+</div>
+</div>
+
+<div class="container py-5">
+  <div class="row g-4">
+
+    <div class="col-12 col-md-3" data-aos="fade-up">
+      <div class="feature-item d-flex align-items-center" style="gap: 12px;">
+        <div class="icon-box1 icon-box d-flex align-items-center" style="margin-left: 50px; width: 56px; height: 56px; background-color: orangered; border-radius: 12px; justify-content: center; color: white;">
+          <i class="bi bi-award"></i>
+        </div>
+        <span class="feature-text" style="font-weight: 600; font-size: 15px; color: black;">Made by Elite Author</span>
+      </div>
+    </div>
+
+    <div class="col-12 col-sm-6 col-md-3" data-aos="fade-up">
+      <div class="feature-item d-flex align-items-center" style="gap: 12px;">
+        <div class="icon-box2 icon-box d-flex align-items-center" style="margin-left: 50px; width: 56px; height: 56px; background-color: #c016a4;  border-radius: 12px; justify-content: center;  color: white;">
+          <i class="bi bi-gem"></i>
+        </div>
+        <span class="feature-text" style=" font-weight: 600;  font-size: 15px;  color: black;">Exclusive Author</span>
+      </div>
+    </div>
+
+    <div class="col-12 col-sm-6 col-md-3" data-aos="fade-up">
+      <div class="feature-item d-flex align-items-center" style="gap: 12px;">
+        <div class="icon-box3 icon-box d-flex align-items-center" style="margin-left: 50px; width: 56px; height: 56px; background-color: #2cc8e4; border-radius: 12px; justify-content: center; color: white;">
+          <i class="bi bi-lightning-charge"></i>
+        </div>
+        <span class="feature-text" style=" font-weight: 600; font-size: 15px; color: black;">Trendsetter Products</span>
+      </div>
+    </div>
+
+    <div class="col-12 col-sm-6 col-md-3" data-aos="fade-up">
+      <div class="feature-item d-flex align-items-center" style="gap: 12px;">
+        <div class="icon-box4 icon-box" style=" margin-left: 50px; width: 56px; height: 56px; background-color: purple; border-radius: 12px; display: flex; align-items: center; color: white; justify-content: center;">
+          <i class="bi bi-rocket"></i>
+        </div>
+        <span class="feature-text" style=" font-weight: 600;  font-size: 15px;  color: black;">Fast Launch</span>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="d-flex justify-content-center" data-aos="fade-up">
+  <div class="d-flex align-items-center justify-content-center border px-4 py-1" style="border-radius: 25px;">
+    What Makes This Template Stand Out
+  </div>
+</div>
+<h1 class="text-center" style="font-weight: 600; font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;" data-aos="fade-up">Expertly Crafted with <br>
+Exclusive Features</h1>
+
+<section class="container">
+  <div class="row">
+    <div class="col-sm-12 col-lg-4" data-aos="fade-up">
+      <div class="card" style="margin-top: 30px; border-radius: 18px; border: 10px whitesmoke solid; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06); height: 390px; ">
+         <img src="https://demo.awaikenthemes.com/landing/wp-content/uploads/2025/05/feature-img-1.png" alt="">
+        <div class="card-body">
+          <h5 class="card-title">Bootstrap 5.x Framework</h5>
+          <p class="card-text" style="color: gray;">Built on the latest Bootstrap version for responsive, mobile-first, and consistent design.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-sm-12 col-lg-4" data-aos="fade-up">
+      <div class="card" style="margin-top: 30px; border-radius: 18px; border: 10px whitesmoke solid; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06); height: 390px">
+        <img src="https://demo.awaikenthemes.com/landing/wp-content/uploads/2025/05/feature-img-2.png" alt="">
+        <div class="card-body">
+          <h5 class="card-title">Crafted Code Excellence</h5>
+          <p class="card-text" style="color: gray;">Clean, well-organized, and developer-friendly code that’s easy to customize and scale.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-sm-12 col-lg-4" data-aos="fade-up">
+      <div class="card" style="margin-top: 30px; border-radius: 18px; border: 10px whitesmoke solid; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06); height: 390px;">
+        <img src="https://demo.awaikenthemes.com/landing/wp-content/uploads/2025/05/feature-img-3.png" alt="">
+        <div class="card-body">
+          <h5 class="card-title">SEO-Friendly Markup</h5>
+          <p class="card-text" style="color: gray;">Semantic HTML structure ensures better indexing, faster load times, and top SEO performance.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<h1 class="midnumber" style="text-align: center; margin-top: 120px; background: linear-gradient(to bottom, gray, whitesmoke, white); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; color: transparent; font-size: 130px;" data-aos="fade-up"> 10+</h1>
+<h2 class="midnumber-title" style=" color: black; text-align: center; font-size: 40px;" data-aos="fade-up">Pre-Built Unique Demos</h2>
+<p class="midnumber-text" style="text-align: center; color: grey; font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;" data-aos="fade-up">Choose from stunning hero sections including video background, image cover, and main layout, all designed <br> for maximum impact and flexibility.</p>
+
+<div class="container px-5" style="align-items: center; justify-content: center;">
+  <div class="row">
+    <div class="icon-row col-lg-4 col-12" data-aos="fade-up" style="justify-content: center; gap: 60px; margin-top: 40px;">
+  <div class="icon-card d-flex" style="align-items: center; gap: 15px;">
+    <div class="icon-circle d-flex" style="width: 56px; height: 56px; background-color: rgb(243, 57, 88); border-radius: 100%; align-items: center; justify-content: center; font-size: 24px; color: white;">
+      <i class="bi bi-filetype-js"></i>
+    </div>
+    <span class="icon-text" style="font-size: 16px; font-weight: 600; color: black;">Well-organized<br>Code</span>
+  </div>
+  </div>
+
+ <div class="icon-row col-lg-4 col-12" data-aos="fade-up" style="justify-content: center; gap: 60px; margin-top: 40px;">
+   <div class="icon-card d-flex" style="align-items: center; gap: 15px;">
+    <div class="icon-circle d-flex" style="width: 56px; height: 56px; background-color: rgb(243, 57, 88); border-radius: 100%; align-items: center; justify-content: center; font-size: 24px; color: white;">
+      <i class="bi bi-person-workspace"></i>
+    </div>
+    <span class="icon-text" style="font-size: 16px; font-weight: 600; color: black;">First 6 Months Of<br>Support Are Free</span>
+  </div>
+ </div>
+
+ <div class="icon-row col-lg-4 col-12" data-aos="fade-up" style="justify-content: center; gap: 60px; margin-top: 40px;">
+  <div class="icon-card d-flex" style="align-items: center; gap: 15px;">
+    <div class="icon-circle d-flex" style="width: 56px; height: 56px; background-color: rgb(243, 57, 88); border-radius: 100%; align-items: center; justify-content: center; font-size: 24px; color: white;">
+      <i class="bi bi-arrow-repeat"></i>
+    </div>
+    <span class="icon-text" style="font-size: 16px; font-weight: 600; color: black;">Free Lifetime<br>Updates</span>
+  </div>
+</div>
+ </div>
+</div>
+
+<div class="container mt-5">
+  <div class="row text-center">
+    <div class="col-lg-4 col-12 mb-4" data-aos="fade-up">
+      <img src="https://demo.awaikenthemes.com/landing/wp-content/uploads/2025/05/nextmind-v1.jpg" class="img-fluid rounded shadow" alt="">
+      <p class="UI-text" style="font-size: 20px; font-weight: bold; margin-top: 15px;">01. AI Agency</p>
+    </div>
+    <div class="col-lg-4 col-12 mb-4" data-aos="fade-up">
+      <img src="https://demo.awaikenthemes.com/landing/wp-content/uploads/2025/05/nextmind-v2.jpg" class="img-fluid rounded shadow" alt="">
+      <p class="UI-text" style="font-size: 20px; font-weight: bold; margin-top: 15px;">02. AI Image Generator</p>
+    </div>
+    <div class="col-lg-4 col-12 mb-4" data-aos="fade-up">
+      <img src="https://demo.awaikenthemes.com/landing/wp-content/uploads/2025/05/nextmind-v3.jpg" class="img-fluid rounded shadow" alt="">
+    <p class="UI-text" style="font-size: 20px; font-weight: bold; margin-top: 15px;">03. AI Chatbot</p>
+    </div>
+  </div>
+   <div class="row text-center">
+    <div class="col-lg-4 col-12 mb-4" data-aos="fade-up">
+      <img src="https://demo.awaikenthemes.com/landing/wp-content/uploads/2025/06/nextmind-ai-solustions.jpg" class="img-fluid rounded shadow" alt="">
+   <p class="UI-text" style="font-size: 20px; font-weight: bold; margin-top: 15px;">04. AI Solutions</p>
+    </div>
+    <div class="col-lg-4 col-12 mb-4" data-aos="fade-up">
+      <img src="https://demo.awaikenthemes.com/landing/wp-content/uploads/2025/06/nextmind-neural-networks.jpg" class="img-fluid rounded shadow" alt="">
+   <p class="UI-text" style="font-size: 20px; font-weight: bold; margin-top: 15px;">05. Neural Networks</p>
+    </div>
+    <div class="col-lg-4 col-12 mb-4" data-aos="fade-up">
+      <img src="https://demo.awaikenthemes.com/landing/wp-content/uploads/2025/05/nextmind-ai-video.jpg" class="img-fluid rounded shadow" alt="">
+   <p class="UI-text" style="font-size: 20px; font-weight: bold; margin-top: 15px;">06. AI Video Generator</p>
+    </div>
+  </div>
+   <div class="row text-center">
+    <div class="col-lg-4 col-12 mb-4" data-aos="fade-up">
+      <img src="https://demo.awaikenthemes.com/landing/wp-content/uploads/2025/05/nextmind-ai-voice.jpg" class="img-fluid rounded shadow" alt="">
+    <p class="UI-text" style="font-size: 20px; font-weight: bold; margin-top: 15px;">07. AI Voice Generator</p>
+    </div>
+    <div class="col-lg-4 col-12 mb-4" data-aos="fade-up">
+      <img src="https://demo.awaikenthemes.com/landing/wp-content/uploads/2025/05/nextmind-ai-startup.jpg" class="img-fluid rounded shadow" alt="">
+   <p class="UI-text" style="font-size: 20px; font-weight: bold; margin-top: 15px;">08. AI Startup</p>
+    </div>
+    <div class="col-lg-4 col-12 mb-4" data-aos="fade-up">
+      <img src="https://demo.awaikenthemes.com/landing/wp-content/uploads/2025/05/nextmind-ai-consulting.jpg" class="img-fluid rounded shadow" alt="">
+   <p class="UI-text" style="font-size: 20px; font-weight: bold; margin-top: 15px;">09. AI Consulting</p>
+    </div>
+  </div>
+  <div class="row text-center">
+    <div class="col-lg-4 col-12 mb-4" data-aos="fade-up">
+      <img src="https://demo.awaikenthemes.com/landing/wp-content/uploads/2025/05/ai-video-voiceover.jpg" class="img-fluid rounded shadow" alt="" >
+   <p class="UI-text" style="font-size: 20px; font-weight: bold; margin-top: 15px;">10. AI Voiceover</p>
+    </div>
+  </div>
+</div>
+
+
+<div class="container-fluid">
+  <div class="row" data-aos="fade-up">
+    <div class="col-sm-">
+      <div class="center-badges d-flex" >
+</div>
+    </div>
+  </div>
+</div>
+
+<div class="d-flex justify-content-center" style="margin-top: 50px;" data-aos="fade-up">
+  <div class="d-flex align-items-center justify-content-center border px-4 py-1" style="border-radius: 25px;">
+    Designed for Real-World Needs
+  </div>
+</div>
+<h1 class="centerhead" style=" text-align: center; color: black; font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif; font-weight: 1000;" data-aos="fade-up">Complete Set of Ready to<br>
+Use Inner Pages</h1>
+<p class="centerbody" style="text-align: center; color: grey; font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+" data-aos="fade-up">Includes all essential inner pages such as About, Services, and Contact, carefully designed to suit your site.</p>
+
+
+<div class="container mt-5">
+  <div class="row text-center">
+    <div class="col-sm-12 col-lg-3 mb-4" data-aos="fade-up">
+      <img src="https://demo.awaikenthemes.com/landing/wp-content/uploads/2025/05/nextmind-about.jpg" class="img-fluid rounded shadow" alt="">
+      <p class="UI-text" style="font-size: 20px; font-weight: bold; margin-top: 15px;">About Us</p>
+    </div>
+
+    <div class="col-sm-12 col-lg-3 mb-4" data-aos="fade-up">
+      <img src="https://demo.awaikenthemes.com/landing/wp-content/uploads/2025/05/nextmind-services.jpg" class="img-fluid rounded shadow" alt="">
+      <p class="UI-text" style="font-size: 20px; font-weight: bold; margin-top: 15px;">Services</p>
+    </div>
+
+    <div class="col-sm-12 col-lg-3 mb-4" data-aos="fade-up">
+      <img src="https://demo.awaikenthemes.com/landing/wp-content/uploads/2025/05/nextmind-services-details.jpg" class="img-fluid rounded shadow" alt="">
+      <p class="UI-text" style="font-size: 20px; font-weight: bold; margin-top: 15px;">Service Single</p>
+    </div>
+
+    <div class="col-sm-12 col-lg-3 mb-4" data-aos="fade-up">
+      <img src="https://demo.awaikenthemes.com/landing/wp-content/uploads/2025/05/nextmind-blog.jpg" class="img-fluid rounded shadow" alt="">
+      <p class="UI-text" style="font-size: 20px; font-weight: bold; margin-top: 15px;">Blog</p>
+    </div>
+  </div>
+
+    <div class="row text-center">
+      <div class="col-sm-12 col-lg-3 mb-4" data-aos="fade-up">
+        <img src="https://demo.awaikenthemes.com/landing/wp-content/uploads/2025/05/nextmind-blog-details.jpg" class="img-fluid rounded shadow" alt="">
+        <p class="UI-text" style="font-size: 20px; font-weight: bold; margin-top: 15px;">Blog Details</p>
+      </div>
+
+      <div class="col-sm-12 col-lg-3 mb-4" data-aos="fade-up">
+        <img src="https://demo.awaikenthemes.com/landing/wp-content/uploads/2025/05/nextmind-case.jpg" class="img-fluid rounded shadow" alt="">
+        <p class="UI-text" style="font-size: 20px; font-weight: bold; margin-top: 15px;">Projects</p>
+      </div>
+
+      <div class="col-sm-12 col-lg-3 mb-4" data-aos="fade-up">
+        <img src="https://demo.awaikenthemes.com/landing/wp-content/uploads/2025/05/nextmind-case-details.jpg" class="img-fluid rounded shadow" alt="">
+        <p class="UI-text" style="font-size: 20px; font-weight: bold; margin-top: 15px;">Project Details</p>
+      </div>
+
+      <div class="col-sm-12 col-lg-3 mb-4" data-aos="fade-up">
+        <img src="https://demo.awaikenthemes.com/landing/wp-content/uploads/2025/05/nextmind-team.jpg" class="img-fluid rounded shadow" alt="">
+        <p class="UI-text" style="font-size: 20px; font-weight: bold; margin-top: 15px;">Our Team</p>
+      </div>
+    </div>
+
+    <div class="row text-center">
+      <div class="col-sm-12 col-lg-3 mb-4" data-aos="fade-up">
+        <img src="https://demo.awaikenthemes.com/landing/wp-content/uploads/2025/05/nextmind-team-details.jpg" class="img-fluid rounded shadow" alt="">
+        <p class="UI-text" style="font-size: 20px; font-weight: bold; margin-top: 15px;">Team Details</p>
+      </div>
+
+      <div class="col-sm-12 col-lg-3 mb-4" data-aos="fade-up">
+        <img src="https://demo.awaikenthemes.com/landing/wp-content/uploads/2025/05/nextmind-testimonials.jpg" class="img-fluid rounded shadow" alt="">
+        <p class="UI-text" style="font-size: 20px; font-weight: bold; margin-top: 15px;">Testimonials</p>
+      </div>
+      
+      <div class="col-sm-12 col-lg-3 mb-4" data-aos="fade-up">
+        <img src="https://demo.awaikenthemes.com/landing/wp-content/uploads/2025/05/nextmind-image-gallery.jpg" class="img-fluid rounded shadow" alt="">
+        <p class="UI-text" style="font-size: 20px; font-weight: bold; margin-top: 15px;">Image Gallery</p>
+      </div>
+
+      <div class="col-sm-12 col-lg-3 mb-4" data-aos="fade-up">
+        <img src="https://demo.awaikenthemes.com/landing/wp-content/uploads/2025/05/nextmind-video-gallery.jpg" class="img-fluid rounded shadow" alt="">
+        <p class="UI-text" style="font-size: 20px; font-weight: bold; margin-top: 15px;">Video Gallery</p>
+      </div>   
+  </div> 
+  <div class="row text-center">
+     <div class="col-sm-12 col-lg-3 mb-4" data-aos="fade-up">
+        <img src="https://demo.awaikenthemes.com/landing/wp-content/uploads/2025/05/nextmind-faq.jpg" class="img-fluid rounded shadow" alt=""> 
+        <p class="UI-text" style="font-size: 20px; font-weight: bold; margin-top: 15px;">FAQ's</p>
+     </div> 
+
+     <div class="col-sm-12 col-lg-3 mb-4" data-aos="fade-up">
+      <img src="https://demo.awaikenthemes.com/landing/wp-content/uploads/2025/05/nextmind-contact.jpg" class="img-fluid rounded shadow" alt="">
+      <p class="UI-text" style="font-size: 20px; font-weight: bold; margin-top: 15px;">Contact us</p>
+     </div>
+
+     <div class="col-sm-12 col-lg-3 mb-4" data-aos="fade-up">
+      <img src="https://demo.awaikenthemes.com/landing/wp-content/uploads/2025/05/nextmind-404.jpg" class="img-fluid rounded shadow" alt="">
+      <p class="UI-text" style="font-size: 20px; font-weight: bold; margin-top: 15px;">Page not found</p>
+     </div>
+</div>
+</div>
+
+<div class="bg-grey" style="background-color: whitesmoke; height: 100%; background-size: cover; background-position: center; background-repeat: no-repeat; padding-top: 95px;">
+
+  <div class="d-flex justify-content-center" style="margin-top: 25px;" data-aos="fade-up">
+  <div class="d-flex align-items-center justify-content-center border px-4 py-1" style="border-radius: 25px; background-color: white;">
+    Premium Features
+  </div>
+</div>
+<h1 class="text-center py-2 px-4" style="font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif; font-weight: 600;" data-aos="fade-up">Premium and Exclusive <br> Features For Free</h1>
+<p class="text-center px-5" style="color: grey;" data-aos="fade-up">Access top-tier features and advanced functionality without the premium price, <br> everything you need, at no extra cost.</p>
+
+
+<div class="container mt-5">
+    <div class="row text-center">
+      <div class="col-sm-12 col-lg-3 mb-4" data-aos="fade-up">
+      <img src="https://demo.awaikenthemes.com/landing/wp-content/uploads/2025/05/Exclusive-feature-1.svg" class="mb-4" alt="">
+      <h3 class="icon-title">Bootstrap 5</h3>
+      <div class="d-flex justify-content-center" style="margin-top: 25px;">
+  <div class="d-flex align-items-center justify-content-center px-5 py-1" style="border-radius: 25px; background-color: rgba(228, 222, 222, 0.719);">
+    CSS Framework
+  </div>
+      </div>
+    </div>
+
+    <div class="col-sm-12 col-lg-3 mb-4" data-aos="fade-up">
+      <img src="https://demo.awaikenthemes.com/landing/wp-content/uploads/2025/05/Exclusive-feature-2.svg" class="mb-4" alt="">
+      <h3 class="icon-title">Google Fonts</h3>
+      <div class="d-flex justify-content-center" style="margin-top: 25px;">
+   <div class="d-flex align-items-center justify-content-center px-5 py-1" style="border-radius: 25px; background-color: rgba(228, 222, 222, 0.719);">
+    Exclusive Fonts
+   </div>
+      </div>
+    </div>
+
+    <div class="col-sm-12 col-lg-3 mb-4" data-aos="fade-up">
+      <img src="https://demo.awaikenthemes.com/landing/wp-content/uploads/2025/05/Exclusive-feature-3.svg" class="mb-4" alt="">
+      <h3 class="icon-title">W3C Validation</h3>
+      <div class="d-flex justify-content-center" style="margin-top: 25px;">
+   <div class="d-flex align-items-center justify-content-center px-5 py-1" style="border-radius: 25px; background-color: rgba(228, 222, 222, 0.719);">
+    Markup Validity 
+   </div>
+      </div>
+    </div>
+
+    <div class="col-sm-12 col-lg-3 mb-4" data-aos="fade-up">
+      <img src="https://demo.awaikenthemes.com/landing/wp-content/uploads/2025/05/Exclusive-feature-4.svg" class="mb-4" alt="">
+      <h3 class="icon-title">Isotope Filtering</h3>
+      <div class="d-flex justify-content-center" style="margin-top: 25px;">
+   <div class="d-flex align-items-center justify-content-center px-5 py-1" style="border-radius: 25px; background-color: rgba(228, 222, 222, 0.719);">
+    Filtering and Sorting
+   </div>
+      </div>
+    </div>
+    </div>
+
+    <div class="row text-center mt-4">
+    <div class="col-sm-12 col-lg-3 mb-4" data-aos="fade-up">
+      <img src="https://demo.awaikenthemes.com/landing/wp-content/uploads/2025/05/Exclusive-feature-5.svg" class="mb-4" alt="">
+      <h3 class="icon-title">Swipe Slider</h3>
+      <div class="d-flex justify-content-center" style="margin-top: 25px;">
+   <div class="d-flex align-items-center justify-content-center px-5 py-1" style="border-radius: 25px; background-color: rgba(228, 222, 222, 0.719);">
+    Touch Slider
+   </div>
+      </div>
+    </div>
+
+    <div class="col-sm-12 col col-lg-3 mb-4" data-aos="fade-up">
+      <img src="https://demo.awaikenthemes.com/landing/wp-content/uploads/2025/05/Exclusive-feature-6.svg" class="mb-4" alt="">
+      <h3 class="icon-title">Contact Form</h3>
+      <div class="d-flex justify-content-center" style="margin-top: 25px;">
+   <div class="d-flex align-items-center justify-content-center px-5 py-1" style="border-radius: 25px; background-color: rgba(228, 222, 222, 0.719);">
+    Dynamic Form
+   </div>
+      </div>
+    </div>
+
+     <div class="col-sm-12 col-lg-3 mb-4" data-aos="fade-up">
+      <img src="https://demo.awaikenthemes.com/landing/wp-content/uploads/2025/05/Exclusive-feature-7.svg" class="mb-4" alt="">
+      <h3 class="icon-title">HTML 5</h3>
+      <div class="d-flex justify-content-center" style="margin-top: 25px;">
+   <div class="d-flex align-items-center justify-content-center px-5 py-1" style="border-radius: 25px; background-color: rgba(228, 222, 222, 0.719);">
+    HTML 5
+   </div>
+      </div>
+    </div>
+
+    <div class="col-sm-12 col-lg-3 mb-4" data-aos="fade-up">
+      <img src="https://demo.awaikenthemes.com/landing/wp-content/uploads/2025/05/Exclusive-feature-8.svg" class="mb-4" alt="">
+      <h3 class="icon-title">CSS 3</h3>
+      <div class="d-flex justify-content-center" style="margin-top: 25px;">
+   <div class="d-flex align-items-center justify-content-center px-5 py-1" style="border-radius: 25px; background-color: rgba(228, 222, 222, 0.719);">
+    CSS 3
+   </div>
+      </div>
+    </div>
+
+  </div>
+  </div>
+ 
+
+ <div class="d-flex justify-content-center" style="margin-top: 55px;" data-aos="fade-up">
+  <div class="d-flex align-items-center justify-content-center border px-4 py-1" style="border-radius: 25px; background-color: transparent">
+    Limitless Design Possibilities
+  </div>
+</div>
+<h1 class="text-center px-4 py-2" style="font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif; font-weight: 550;" data-aos="fade-up">Endless Features For <br> Visionary Creators</h1>
+
+
+<div class="container-fluid">
+<div class="row align-items-center">
+  <div class="col-12 col-lg-3" data-aos="fade-up">
+    <div class="card" style="border: 10px white solid; background-color: rgb(233, 228, 228); border-radius: 15px;">
+      <img src="https://demo.awaikenthemes.com/landing/wp-content/uploads/2025/05/limitless-img-1.png" alt="" class="card-image">
+      <div class="card-body">
+        <h5 class="card-title text-center">Perfect Pre-Built Inner Pages</h5>
+        <p class="card-text">Get access to 10+ professionally designed inner pages, ready to launch your site in just minutes</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-12 col-lg-3" data-aos="fade-up">
+    <div class="card my-4" style="border: 10px white solid; background-color: rgb(233, 228, 228); border-radius: 15px;">
+      <img src="https://demo.awaikenthemes.com/landing/wp-content/uploads/2025/05/limitless-img-2.png" alt="" class="card-image" style="height: 190px;">
+      <div class="card-body">
+        <h5 class="card-title text-center">Beautiful Text Animations</h5>
+        <p class="card-text">Engaging, hand-crafted text animations that enhance your brand and elevate your website’s expression.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-12 col-lg-3" data-aos="fade-up">
+<div class="card my-4" style="border: 10px white solid; background-color: rgb(233, 228, 228); border-radius: 15px;">
+  <img src="https://demo.awaikenthemes.com/landing/wp-content/uploads/2025/05/limitless-img-3.png" alt="" class="card-image">
+  <div class="card-body">
+    <h5 class="card-title">Fully Responsive Layouts</h5>
+    <p class="card-text">Pixel-perfect layouts that adapt beautifully across devices, built for a seamless user experience.</p>
+  </div>
+</div>
+  </div>
+
+  <div class="col-12 col-lg-3" data-aos="fade-up">
+<div class="card" style="border: 10px white solid; background-color: rgb(233, 228, 228); border-radius: 15px;">
+  <img src="https://demo.awaikenthemes.com/landing/wp-content/uploads/2025/05/limitless-img-4.png" alt="" class="card-image">
+  <div class="card-body">
+    <h5 class="card-title">Outstanding Performance</h5>
+    <p class="card-text">Optimized for speed and efficiency to ensure lightning-fast load times and smooth site delivery.</p>
+  </div>
+</div>
+  </div>
+</div>
+</div>
+
+<div class="d-flex justify-content-center px-0" style="margin-top: 35px;" data-aos="fade-up">
+   <div class="d-flex align-items-center justify-content-center px-5 py-1 border" style="border-radius: 25px; color: black;">
+    Fully Compatible with All Browsers and Devices
+   </div>
+      </div>
+
+      <h1 class="text-center" style="font-weight: 650; font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;" data-aos="fade-up">Responsive Layout for All Devices</h1>
+      <p class="text-center px-2" style="color: gray;" data-aos="fade-up">The layout automatically detects screen size and adjusts the content, ensuring a fully <br> responsive experience on any device.</p>
+
+
+      <div class="container" style="margin-top: 55px;">
+  <div class="row text-center">
+    <div class="col-sm-12 col-lg-3" data-aos="fade-up">
+      <i class="bi bi-display" style="font-size: 67px;"></i>
+      <h3 class="icontitle2" style="font-size: 30px;">1920 x 1080px</h3>
+      <p class="icontitle-sub2" style="color: rgb(109, 102, 102);">Full Screen<br>Layout</p>
+    </div>
+
+    <div class="col-sm-12 col-lg-3" data-aos="fade-up">
+      <i class="bi bi-laptop" style="font-size: 67px;"></i>
+      <h3 class="icontitle2" style="font-size: 30px;">1366 x 786px</h3>
+      <p class="icontitle-sub2" style="color: rgb(109, 102, 102);">Notebook<br>Screen Layout</p>
+    </div>
+
+    <div class="col-sm-12 col-lg-3" data-aos="fade-up">
+      <i class="bi bi-laptop" style="font-size: 67px;"></i>
+      <h3 class="icontitle2" style="font-size: 30px;">1024 x 768px</h3>
+      <p class="icontitle-sub2" style="color: rgb(109, 102, 102);">Tablet<br>Screen Layout</p>
+    </div>
+
+    <div class="col-sm-12 col-lg-3" data-aos="fade-up">
+      <i class="bi bi-phone" style="font-size: 67px;"></i>
+      <h3 class="icontitle2" style="font-size: 30px;">375 x 667px</h3>
+      <p class="icontitle-sub2" style="color: rgb(109, 102, 102);">Mobile<br>Screen Layout</p>
+    </div>
+  </div>
+</div>
+
+
+<div class="herod" style="background-image: url(Images/Bg-Img.jpeg); height: 65vh; background-size: cover; background-position: center; background-repeat: no-repeat;">
+
+<div class="herod-content" style="align-items: center;">
+
+  <div class="d-flex justify-content-center" style="margin-top: 35px;" data-aos="fade-up">
+   <div class="d-flex align-items-center justify-content-center py-2 px-4" style="border-radius: 25px; color: white; margin-top: 50px; background-color: transparent; border: 1px solid gray;">
+    Pay Once and Get Free Lifetime Updates
+   </div>
+      </div>
+      <h1 class="text-center px-2 mt-2" style="font-size: px; color: white; font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif; font-weight: 650;" data-aos="fade-up">Buy the HTML Template and <br> Start Building Your Dream <br> Website Today!</h1> 
+
+      <div class="btn-center d-flex justify-content-center mt-4" data-aos="fade-up">
+      <button class="my-btn px-5 py-3 text-bg-danger" style="border: none; border-radius: 15px; font-weight: 650; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">Purchase Template  <i class="bi bi-arrow-right px-1" style="font-weight: 650;"></i></button>
+      </div>
+
+      <section class="container">
+      <div class="row">
+        <div class="col-sm-12 col-12" data-aos="fade-up" style="text-align: center; margin-top: 30px;">
+    <span class="lasttext" style="color: white; padding-top: 60px; align-items: start;">powered by</span> 
+   <img src="https://demo.awaikenthemes.com/landing/wp-content/uploads/2025/05/awaiken-logo.svg" class="lastimg" style="margin-bottom: 3px; margin-left: 25px; align-items: end;" alt="">
+   </div>
+  </div>
+  </section>
+
+</div>
+</div>
+
+
+  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+  <script>
+    AOS.init();
+  </script>
+  <script src="bootstrap-5.3.3-dist/css/jquery.js"></script>
+  <script src="bootstrap-5.3.3-dist/js/bootstrap.min.js"></script>
+</body>
+</html> 
